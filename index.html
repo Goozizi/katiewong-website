@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Katie Wong — The Quiet Arrival</title>
+<meta name="description" content="The Quiet Arrival, a furniture collection by Katie Wong, interiors and furniture designer based in London.">
+<link rel="icon" href="data:,">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&amp;family=Jost:wght@300;400;500&amp;family=Tenor+Sans&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#1B1411}
+html{scroll-behavior:smooth}
+a{color:#D9C2A3}a:hover{color:#F3E6D4}
+button,input,textarea{font-family:inherit}
+.btn:focus-visible,.card:focus-visible,.pill:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid #D9C2A3;outline-offset:3px}
+.card{transition:filter .5s ease}
+.grid:hover .card{filter:brightness(.38) saturate(.6)}
+.grid .card:hover{filter:none}
+.card img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.card:hover img{transform:scale(1.05)}
+.glow{position:absolute;inset:0;pointer-events:none;opacity:0;animation-name:glowA;animation-duration:1s;animation-fill-mode:both}
+@keyframes revealA{from{clip-path:inset(14% 14% 14% 14%);opacity:0}to{clip-path:inset(0 0 0 0);opacity:1}}
+@keyframes revealB{from{clip-path:inset(14% 14% 14% 14%);opacity:0}to{clip-path:inset(0 0 0 0);opacity:1}}
+@keyframes glowA{0%{opacity:.9}50%{opacity:.9}100%{opacity:0}}
+@keyframes glowB{0%{opacity:.9}50%{opacity:.9}100%{opacity:0}}
+.hero-img{animation:drift 18s ease-out both}
+@keyframes drift{from{transform:scale(1.08)}to{transform:scale(1)}}
+.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.zoomIn{animation:zoomIn .8s cubic-bezier(.2,.7,.2,1) both}
+@keyframes zoomIn{from{opacity:0;transform:scale(.94);filter:brightness(.3)}to{opacity:1;transform:none;filter:none}}
+.fade{animation:fade .45s ease both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.slideIn{animation:slideIn .6s cubic-bezier(.2,.8,.2,1) both}
+@keyframes slideIn{from{transform:translateX(100%)}to{transform:none}}
+@media (prefers-reduced-motion: reduce){.card,.glow,.hero-img,.rise,.zoomIn,.fade,.slideIn{animation:none !important}.glow{opacity:0}html{scroll-behavior:auto}}
+</style>
+
+</head>
+<body>
+
+<div style="position: relative; min-height: 100vh; background: #1B1411; color: #EFE6DA; font-family: Jost, system-ui, sans-serif; font-weight: 300; overflow-x: hidden">
+
+<header style="position: absolute; top: 0; left: 0; right: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 24px clamp(20px, 4vw, 64px)">
+<a href="#top" aria-label="Katie Wong, home" style="display: inline-flex; align-items: center; min-height: 44px; text-decoration: none"><span style="font-family: 'Tenor Sans', sans-serif; font-size: 18px; letter-spacing: 0.14em; color: #EFE6DA; white-space: nowrap">KATIE WONG</span></a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: clamp(16px, 2.4vw, 36px); font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase">
+<a href="#collection" style="color: #EFE6DA; text-decoration: none">Collection</a>
+<a href="#story" style="color: #EFE6DA; text-decoration: none">Story</a>
+<a href="#about" style="color: #EFE6DA; text-decoration: none">About</a>
+<a href="#hix" style="color: #EFE6DA; text-decoration: none">HIX 2026</a>
+<a href="#enquire" style="color: #EFE6DA; text-decoration: none">Contact</a>
+</nav>
+<a class="btn" href="#enquire" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 1px solid rgba(239,230,218,.4); border-radius: 999px; background: rgba(27,20,17,.35); color: #EFE6DA; text-decoration: none; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase">Contact me</a>
+</header>
+
+<section id="top" style="position: relative; min-height: max(680px, 92vh); display: flex; align-items: flex-end; overflow: hidden; background: #1E1512">
+<video class="hero-img" src="media/hero-video.mp4" poster="media/hero-poster.jpg" autoplay="" muted="" loop="" playsinline="" preload="auto" aria-label="Film of The Quiet Arrival collection: lounge chair, wall lamp and bar cabinet" style="position: absolute; top: 0; right: 0; height: 100%; width: max(46%, min(100%, 60vh)); object-fit: cover; object-position: 50% 55%"></video>
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(27,20,17,.92) 0%, rgba(27,20,17,.55) 42%, rgba(27,20,17,0) 70%)"></div>
+<div style="position: relative; width: 100%; max-width: 1360px; margin: 0 auto; padding: 0 clamp(20px, 4vw, 64px) clamp(56px, 9vh, 110px); display: flex; flex-direction: column; gap: 22px">
+<p class="rise" style="margin: 0; font-size: 12px; letter-spacing: 0.32em; text-transform: uppercase; color: #D9C2A3; animation-delay: .2s">A collection by Katie Wong</p>
+<h1 class="rise" style="margin: 0; max-width: 720px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(56px, 8.5vw, 128px); line-height: 0.92; letter-spacing: -0.01em; animation-delay: .35s">The Quiet Arrival</h1>
+<p class="rise" style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(22px, 2.4vw, 32px); color: #E6D6C2; animation-delay: .5s">begins the moment we slow down.</p>
+<div class="rise" style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; animation-delay: .65s">
+<a class="btn" href="#collection" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; background: #D9C2A3; color: #1B1411; text-decoration: none; font-size: 12px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase">Explore the collection</a>
+<a class="btn" href="#hix" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border: 1px solid rgba(239,230,218,.5); color: #EFE6DA; text-decoration: none; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase">HIX Europe · Stand P9</a>
+</div>
+</div>
+</section>
+
+<section id="story" style="background: #EFE7DC; color: #2A1F1A">
+<div style="max-width: 1360px; margin: 0 auto; padding: clamp(72px, 10vw, 140px) clamp(20px, 4vw, 64px); display: flex; flex-wrap: wrap; gap: clamp(40px, 6vw, 96px); align-items: center">
+<div style="flex: 1 1 420px; display: flex; flex-direction: column; gap: 24px; max-width: 540px">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(52px, 6.4vw, 96px); line-height: 0.92; letter-spacing: -0.01em">The Quiet Arrival</h2>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(22px, 2.2vw, 30px); line-height: 1.35; color: #6F5643">Arrival is more than reaching a destination. It is a moment to pause, slow down and settle into a space.</p>
+<p style="margin: 6px 0 0; font-size: 17px; font-weight: 300; line-height: 1.8">Designed by Katie Wong in collaboration with Bergman Design House, The Quiet Arrival explores this feeling through sculptural forms, tactile materials and warm, layered tones. Curved silhouettes invite you closer, textures encourage touch, and considered details reveal themselves through the changing light. Each piece is designed to bring a sense of ease and belonging to the spaces we inhabit.</p>
+<p style="margin: 6px 0 0; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(22px, 2vw, 26px); line-height: 1.4">An invitation to linger, find your own rhythm, and arrive with your senses.</p>
+</div>
+<div style="flex: 1 1 480px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; align-items: start">
+<img src="media/story-new-1.jpg" alt="Looking down on the coffee table and area rug beside the lounge chair" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; grid-column: span 2; grid-row: span 2; height: 100%">
+<img src="media/story-new-2.jpg" alt="A lounge chair and glowing table lamp by a window at sunset" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover">
+<img src="media/story-new-3.jpg" alt="Fern shadows across a curved linen surface" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover">
+</div>
+</div>
+</section>
+
+<section id="collection" style="max-width: 1360px; margin: 0 auto; padding: clamp(72px, 10vw, 140px) clamp(20px, 4vw, 64px)">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 44px">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.32em; text-transform: uppercase; color: #D9C2A3">The collection</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(40px, 5vw, 68px); line-height: 1">Sculptural comfort</h2>
+</div>
+<div id="filters" role="group" aria-label="Filter pieces" style="display: flex; flex-wrap: wrap; gap: 8px">
+
+</div>
+</div>
+<div id="grid" class="grid" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 6px">
+
+</div>
+</section>
+
+<section id="about" style="background: #EFE7DC; color: #2A1F1A">
+<div style="max-width: 1360px; margin: 0 auto; padding: clamp(72px, 10vw, 140px) clamp(20px, 4vw, 64px); display: flex; flex-wrap: wrap; gap: clamp(40px, 6vw, 96px); font-family: Jost, system-ui, sans-serif">
+<div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 22px; max-width: 420px">
+<img src="media/katie-wong-portrait.jpg" alt="Portrait of Katie Wong" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; margin-bottom: 10px">
+<h2 style="margin: 0; font-family: 'Tenor Sans', sans-serif; font-weight: 400; font-size: clamp(34px, 3.6vw, 52px); line-height: 1.05; letter-spacing: 0.12em; color: #2A1F1A">KATIE WONG</h2>
+<p style="margin: 0; font-size: 11px; font-weight: 400; line-height: 2.1; letter-spacing: 0.26em; text-transform: uppercase; color: #6F5643">Interiors &amp; Furniture Designer<br>Associate at Bergman Design House</p>
+</div>
+<div style="flex: 2 1 480px; display: flex; flex-direction: column; gap: 22px; max-width: 680px">
+<p style="margin: 0; font-size: clamp(20px, 1.8vw, 24px); font-weight: 300; line-height: 1.45; letter-spacing: -0.01em">Katie Wong is a London-based interiors and furniture designer and Associate at Bergman Design House, with over a decade of experience spanning Hong Kong and London.</p>
+<p style="margin: 0; font-size: 17px; font-weight: 300; line-height: 1.8; color: #3A2C25">With a background in visual arts, Katie brings an artistic perspective to both spaces and objects. Her approach centres on composition, materiality and atmosphere, combining sculptural forms with a sensitive use of colour, texture and detail.</p>
+<p style="margin: 0; font-size: 17px; font-weight: 300; line-height: 1.8; color: #3A2C25">Her work balances artistic expression with everyday functionality, creating interiors and furniture that feel considered, tactile and full of character. Each design explores the relationship between people and their surroundings, with an emphasis on warmth and a sense of connection.</p>
+</div>
+</div>
+</section>
+
+<section id="hix" style="position: relative; overflow: hidden; background: #1E1512">
+<img src="media/06-wall-lamp.jpg" alt="" aria-hidden="true" style="position: absolute; right: 0; top: 0; width: min(46%, 620px); height: 100%; object-fit: cover; opacity: .55">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, #1E1512 0%, #1E1512 52%, rgba(30,21,18,.2) 100%)"></div>
+<div style="position: relative; max-width: 1360px; margin: 0 auto; padding: clamp(72px, 10vw, 130px) clamp(20px, 4vw, 64px); display: flex; flex-direction: column; gap: 26px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.32em; text-transform: uppercase; color: #D9C2A3">You're invited</p>
+<h2 style="margin: 0; max-width: 680px; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(40px, 5vw, 68px); line-height: 1.02">Discover the collection at HIX Europe 2026</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; max-width: 760px">
+<div><p style="margin: 0; font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: #B8A595">Dates</p><p style="margin: 8px 0 0; font-size: 18px">25 – 26 November 2026</p></div>
+<div><p style="margin: 0; font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: #B8A595">Stand</p><p style="margin: 8px 0 0; font-size: 18px">P9</p></div>
+<div><p style="margin: 0; font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: #B8A595">Venue</p><p style="margin: 8px 0 0; font-size: 18px; line-height: 1.5">ExCeL London<br>1 Western Gateway, Royal Victoria Dock, London E16 1XL</p></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
+<a class="btn" href="#enquire" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border: 1px solid rgba(239,230,218,.5); color: #EFE6DA; text-decoration: none; font-size: 12px; letter-spacing: 0.22em; text-transform: uppercase">Book a meeting at the stand</a>
+</div>
+</div>
+</section>
+
+<section id="enquire" style="max-width: 1360px; margin: 0 auto; padding: clamp(72px, 10vw, 140px) clamp(20px, 4vw, 64px); display: flex; flex-wrap: wrap; gap: clamp(40px, 6vw, 96px)">
+<div style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 18px; max-width: 640px">
+<p style="margin: 0; font-size: 12px; letter-spacing: 0.32em; text-transform: uppercase; color: #D9C2A3">Contact</p>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(40px, 5vw, 64px); line-height: 1">Get in touch</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #D8CBBB">For enquiries about The Quiet Arrival, press and media, or to share a thought about the collection, I would love to hear from you.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #D8CBBB">Tell me a little about what you have in mind and I'll be in touch.</p>
+<a href="mailto:info@katiewg.com" style="align-self: flex-start; margin-top: 8px; padding-bottom: 6px; border-bottom: 1px solid #D9C2A3; color: #EFE6DA; text-decoration: none; font-family: 'Cormorant Garamond', serif; font-size: clamp(26px, 3vw, 36px)">info@katiewg.com</a>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #3A2C25">
+<div style="max-width: 1360px; margin: 0 auto; padding: 32px clamp(20px, 4vw, 64px); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: #B8A595">
+<span>The Quiet Arrival</span>
+<a href="mailto:info@katiewg.com" style="color: #D9C2A3; text-decoration: none; text-transform: none; letter-spacing: 0.06em">info@katiewg.com</a>
+<span>© 2026 KATIE WONG</span>
+</div>
+</footer>
+
+<div id="detail"></div>
+
+
+
+</div>
+
+<script src="site.js"></script>
+</body>
+</html>
