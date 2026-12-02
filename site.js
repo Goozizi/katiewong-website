@@ -108,7 +108,7 @@
       '<div style="display: flex; flex-wrap: wrap; gap: clamp(32px, 5vw, 72px); align-items: stretch">' +
       '<div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 12px">' +
       '<div class="zoomIn" style="position: relative; ' + (p.heroFull && p.img ? '' : 'min-height: 560px; ') + 'overflow: hidden; background: radial-gradient(90% 70% at 50% 40%, #4A372C 0%, #2A1F1A 60%, #1E1512 100%)">' + media + '</div>' + gallery + '</div>' +
-      '<div style="flex: 1 1 380px; display: flex; flex-direction: column; justify-content: center; gap: 22px">' +
+      '<div style="flex: 1 1 380px; display: flex; flex-direction: column; justify-content: flex-start; align-self: flex-start; position: sticky; top: 24px; gap: 22px">' +
       '<p class="rise" style="margin: 0; font-size: 12px; letter-spacing: 0.32em; text-transform: uppercase; color: #D9C2A3; animation-delay: .2s">' + p.num + ' · ' + esc(p.cat) + '</p>' +
       '<h2 class="rise" style="margin: 0; font-family: \'Cormorant Garamond\', serif; font-weight: 300; font-size: clamp(44px, 5vw, 72px); line-height: 1; animation-delay: .3s">' + esc(p.name) + '</h2>' +
       '<p class="rise" style="margin: 0; font-size: 17px; line-height: 1.75; color: #D8CBBB; animation-delay: .4s">' + esc(p.desc) + '</p>' +
