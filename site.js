@@ -119,7 +119,7 @@
       '<div><dt style="' + dt + '">Price</dt><dd style="' + dd + '">On request</dd></div>' +
       '</dl>' +
       '<div class="rise" style="display: flex; flex-wrap: wrap; gap: 12px; animation-delay: .6s">' +
-      '<a class="btn" href="#enquire" data-close style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 30px; background: #D9C2A3; color: #1B1411; text-decoration: none; font-size: 12px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase">Enquire about this piece</a>' +
+      '<a class="btn" href="mailto:info@katiewg.com?subject=' + encodeURIComponent('Enquiry: ' + p.name) + '" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 30px; background: #D9C2A3; color: #1B1411; text-decoration: none; font-size: 12px; font-weight: 500; letter-spacing: 0.22em; text-transform: uppercase">Enquire about this piece</a>' +
       '</div></div></div>' + story + '</div></div>';
     document.body.style.overflow = 'hidden';
     var dialog = detailEl.firstChild;
