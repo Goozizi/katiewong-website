@@ -16,7 +16,7 @@
       size: 'Ø 50 × H 55 cm',
       material: 'Hammered frame with metallic paint finish · mother of pearl',
       desc: 'A refined side table with a detachable tray, designed for modern living and hospitality. The tray lifts effortlessly, transforming a sculptural table into a versatile serving piece. Quiet utility, lasting beauty.' },
-    { id: 'bar', num: '05', cat: 'Storage', name: 'Bar Cabinet', img: '05-bar-cabinet.jpg', pos: '50% 40%', heroFull: true, gallery: [{ src: '05-bar-cabinet-detail-handles.jpg', alt: 'Hammered bronze handles on the textured doors of the bar cabinet' }, { src: '05-bar-cabinet-detail-open.jpg', alt: 'The bar cabinet open, with lit glass shelves and a stone counter' }, { src: '05-bar-cabinet-detail-full.jpg', alt: 'The bar cabinet open in full, with glass shelves, stone counter and door storage', full: true}],
+    { id: 'bar', num: '05', cat: 'Storage', name: 'Bar Cabinet', img: '05-bar-cabinet.jpg', pos: '50% 40%', heroFull: true, gallery: [{ src: '05-bar-cabinet-detail-handles.jpg', alt: 'Hammered bronze handles on the textured doors of the bar cabinet', tall: true }, { src: '05-bar-cabinet-detail-full.jpg', alt: 'The bar cabinet open in full, with glass shelves, stone counter and door storage', tall: true }],
       size: 'W 110 × D 60 × H 180 cm',
       material: 'Textured timber · hammered metal · Taj Mahal marble · high-gloss dark eucalyptus wood',
       desc: 'Gradient-toned doors in sculpted, textured timber meet hand-hammered metal handles, bringing a sense of quiet elegance. Open them to reveal a high-gloss, piano-lacquered dark eucalyptus interior and a Taj Mahal marble counter, set for the evening ritual of arrival.' },
@@ -94,7 +94,7 @@
     var story = '';
     var gallery = (p.gallery && p.gallery.length)
       ? '<div class="rise" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; animation-delay: .5s">' +
-        p.gallery.map(function (g) { return '<img src="' + g.src + '" alt="' + esc(g.alt) + '" loading="lazy" style="' + (g.full ? 'display: block; width: 100%; height: auto; grid-column: 1 / -1' : 'display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover') + '">'; }).join('') + '</div>'
+        p.gallery.map(function (g) { return '<img src="' + g.src + '" alt="' + esc(g.alt) + '" loading="lazy" style="' + (g.full ? 'display: block; width: 100%; height: auto; grid-column: 1 / -1' : g.tall ? 'display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover' : 'display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover') + '">'; }).join('') + '</div>'
       : '';
     detailEl.innerHTML =
       '<div class="fade" role="dialog" aria-modal="true" aria-label="' + esc(p.name) + '" style="position: fixed; inset: 0; z-index: 30; background: #1B1411; overflow-y: auto">' +
