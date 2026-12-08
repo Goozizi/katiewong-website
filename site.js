@@ -118,7 +118,7 @@
       '<div><dt style="' + dt + '">Dimensions</dt><dd style="' + dd + '">' + esc(p.size) + '</dd></div>' +
       '</dl>' +
       '<div class="rise" style="display: flex; flex-wrap: wrap; gap: 12px; animation-delay: .6s">' +
-      '<a class="btn" href="mailto:info@katiewg.com?subject=' + encodeURIComponent('Enquiry: ' + (p.subject || p.name + ' ' + p.type)) + '" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; background: #D9C2A3; color: #1B1411; text-decoration: none; font-size: 11px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase">Enquire about this piece</a>' +
+      '<a class="btn" href="mailto:info@katiewg.com?subject=' + encodeURIComponent('Enquiry: ' + (p.subject || p.name + ' ' + p.type)) + '" style="display: inline-flex; align-items: center; min-height: 30px; padding: 0 12px; background: #D9C2A3; color: #1B1411; text-decoration: none; font-size: 9px; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase">Enquire about this piece</a>' +
       '</div></div></div>' + story + '</div></div>';
     document.body.style.overflow = 'hidden';
     var dialog = detailEl.firstChild;
